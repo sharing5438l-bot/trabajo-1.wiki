@@ -1,4 +1,4 @@
-## "po"
+## "p0"
 
 Mi predicción/respuesta: El cliente es el navegador que hace la petición. El servidor es el computador o programa que recibe esa petición y se encarga de procesarla.
 Entrada: Viaja el request, que contiene información como el método, la URL, los headers y en algunos casos datos en el body.
